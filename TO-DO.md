@@ -1,0 +1,2 @@
+- take into account no data in rasters
+- plot : nodata, raster layers, automatic cmap
